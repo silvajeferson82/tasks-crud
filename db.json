@@ -1,0 +1,36 @@
+{
+  "tasks": [
+    {
+      "id": "2e197e3f-24f4-430e-97c9-f837ebc60a3a",
+      "title": "Jeferson Silva",
+      "description": "jeferson@email.com.br",
+      "completed_at": "2026-03-01T20:51:47.396Z",
+      "created_at": "2026-03-01T14:40:56.159Z",
+      "updated_at": "2026-03-01T20:51:47.397Z"
+    },
+    {
+      "id": "57fcee9e-c4d1-4de8-828f-a4c2e6d7e3c8",
+      "title": "Task 01",
+      "description": "Descrição da Task 01",
+      "completed_at": null,
+      "created_at": "2026-03-01T21:02:42.038Z",
+      "updated_at": "2026-03-01T21:02:42.038Z"
+    },
+    {
+      "id": "e1d5b757-36b1-4cbd-a07c-04b594772c3d",
+      "title": "Task 02",
+      "description": "Descrição da Task 02",
+      "completed_at": null,
+      "created_at": "2026-03-01T21:02:42.050Z",
+      "updated_at": "2026-03-01T21:02:42.050Z"
+    },
+    {
+      "id": "5aacc5c4-28c2-4d03-b77e-af2319d4ed6d",
+      "title": "Task 03",
+      "description": "Descrição da Task 03",
+      "completed_at": null,
+      "created_at": "2026-03-01T21:02:42.057Z",
+      "updated_at": "2026-03-01T21:02:42.057Z"
+    }
+  ]
+}

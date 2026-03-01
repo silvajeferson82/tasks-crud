@@ -1,0 +1,18 @@
+{
+  "name": "tasks-crud",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --watch  src/server.js",
+    "import": "node scripts/import-csv.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "API RESTful para gerenciamento de tarefas com Node.js puro",
+  "dependencies": {
+    "csv-parse": "^5.5.0"
+  }
+}
